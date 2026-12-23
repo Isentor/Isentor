@@ -4,9 +4,7 @@
 
 I build WordPress platforms and Python tools for content, publishing and the work that connects them.
 
-My work combines WordPress, Python and system integration with hands-on experience in e-commerce, analytics and digital operations.
-
-My projects involve content modelling, data migration and API integration. I investigate unexpected behavior and check whether changes preserve data and recover safely from interrupted operations.
+I rebuild content-heavy websites without losing their archives, and build publishing tools you can trust when something goes wrong. Behind the code: years of running an online store and working with operational data.
 
 ## What I work with
 
@@ -21,6 +19,7 @@ My projects involve content modelling, data migration and API integration. I inv
 - Scheduling and queue-based systems
 - Validation and safeguards
 - Transactional state and recovery workflows
+- Approval workflows
 - Data integrity and content deduplication
 - Integration and contract testing
 - Git & GitHub
@@ -35,11 +34,13 @@ My projects involve content modelling, data migration and API integration. I inv
 - WordPress
 - WooCommerce
 - Custom WordPress development
+- Leaflet maps and game-data pipelines
 - Content modelling and migration validation
 - Website architecture
 - Information architecture
-- Content-driven websites
-- Technical SEO, responsive UI and accessibility verification
+- Technical SEO and consent-based analytics (GA4)
+- Release verification and rollback
+- Responsive UI and accessibility verification
 
 ### Data & Analytics
 
@@ -65,79 +66,70 @@ My projects involve content modelling, data migration and API integration. I inv
 
 ## Selected Work
 
-### Content Publishing Automation
-
-A modular Python application for preparing, selecting and scheduling social media content through a command-line workflow.
-
-The system combines transactional SQLite storage, content selection and deduplication, validated publishing packages and a Meta Graph API adapter. It records publication intent before the request and uses API readback to reconcile uncertain results.
-
-One controlled live test confirmed public delivery. Routine production use remains blocked pending batch-wide checks. The current executor uses the Windows credential store, while a separate credential-management service remains unfinished.
-
-**Focus:** Python · SQLite · REST APIs · Scheduling · Data Integrity · Recovery · Contract Testing
-
 ### Tawerna Gothic
 
-A long-running gaming platform that I created in 2005 and continue to develop as its Creator, Technical Owner & Product Lead.
+A gaming platform I started in 2005 and still run as its creator, technical owner and product lead.
 
-The project combines a custom WordPress platform with controlled content migration, information architecture and an editorial ecosystem. A human-led orchestration workflow routes research, scripting, thumbnails, short-form content, localization and portal writing through defined ownership, quality checks and final acceptance.
+I rebuilt it on custom WordPress without losing years of editorial work, then built the tools around it: an [interactive map](https://interactivemap.tawerna-gothic.pl/) and a [Lockpicker](https://lockpicker.tawerna-gothic.pl/) for Gothic Remake players, and in December a [second map](https://interactivemap-archolos.tawerna-gothic.pl/) for the Archolos mod with more than 24,000 searchable locations and items. A coordinated editorial workflow handles research, scripts, thumbnails, short-form content and localization, with a person signing off at every stage. The publishing integration has created and updated live articles under specific approvals.
 
-The publishing integration has verified draft creation and changes to published articles on the live site under specific approvals. I also released an [interactive map](https://interactivemap.tawerna-gothic.pl/) and [Lockpicker](https://lockpicker.tawerna-gothic.pl/), a browser interface built around Kamil Cieślik's MIT-licensed solver.
-
-**Focus:** WordPress · PHP · Python · PowerShell · Information Architecture · Workflow Orchestration · Quality Assurance
+**Focus:** WordPress · PHP · Python · Information Architecture · Workflow Orchestration · Quality Assurance
 
 ### Grytycy.pl
 
-A gaming platform undergoing a staged rebuild around a custom WordPress backend, a canonical article model and a responsive child theme.
+A gaming site rebuilt in stages around a custom WordPress backend. I kept every article and old link intact, then released the new editorial homepage, search and article pages with a rollback plan ready.
 
-The migration verified all 451 eligible articles. The homepage, search, hubs and article templates went live in November, followed by metadata and structured-data updates. The rollout used file manifests, route checks and a rollback plan.
+Since then the site has gained a site identity, clear rules for search engines, a privacy-policy page, analytics that respect reader consent and a faster way to launch new game hubs.
 
-**Focus:** WordPress · PHP · MySQL · Content Modelling · Migration Validation · Responsive UI · Accessibility Testing
+**Focus:** WordPress · PHP · MySQL · Content Modelling · Migration Validation · Technical SEO · Responsive UI
+
+### Content Publishing Automation
+
+A Python tool that plans social media posts, sends them safely and checks what the platform actually received, even when a request fails halfway.
+
+It saves its intent before sending anything and verifies the result afterwards instead of guessing. It scheduled a full week of posts in one approved run, and the platform confirmed every one. Every run stays under my approval, and a closing publication check and an Instagram Reels workflow are next.
+
+**Focus:** Python · SQLite · REST APIs · Scheduling · Recovery · Contract Testing
 
 ### Data & Process Projects
 
-I also work with projects involving data analysis, reporting, optimization and process improvement.
-
-My professional background includes working with sales, inventory and profitability data, preparing reports and dashboards, and using operational data to improve real business processes.
+I also work with data analysis, reporting and process improvement. My professional background includes sales, inventory and profitability data, reports and dashboards, and using operational data to improve real business processes.
 
 **Focus:** Data Analysis · SQL · Excel · Reporting · Process Optimization
 
 ### E-commerce & Digital
 
-I have hands-on experience building and operating an e-commerce business, including store structure, product pages, pricing, promotions, fulfillment, SEO, analytics and digital acquisition.
-
-I also have long-term experience managing websites, blogs and digital content across WordPress and other CMS platforms.
+I built and ran an online store: structure, product pages, pricing, promotions, fulfillment, SEO, analytics and acquisition. I have also managed websites, blogs and content on WordPress and other CMS platforms for many years.
 
 **Focus:** Shopify · WordPress · WooCommerce · SEO · Google Analytics · Search Console · Digital Content
 
 ## Background
 
-Running a Shopify store gave me experience with pricing, promotions, fulfillment and digital acquisition. In operational roles, I have used sales, inventory and profitability data to prepare reports and improve processes.
+Running a Shopify store taught me pricing, promotions, fulfillment and digital acquisition. In operational roles I used sales, inventory and profitability data to prepare reports and improve processes.
 
-Years of managing websites and content also shape how I approach development: the structure needs to work for the people maintaining it, and changes need to be checked before release.
+Years of managing websites and content also shape how I build: the structure has to work for the people maintaining it, and changes need to be checked before release.
 
-I studied **Business Psychology at SWPS**, which complements my technical work with experience in communication, digital content and understanding how people interact with products, services and information.
+I studied **Business Psychology at SWPS**, which shapes how I think about communication and how people use digital products.
 
 ## Currently focused on
 
-- Developing reliable Python publishing workflows
-- Building and improving production websites
-- Diagnosing integration failures and improving recovery workflows
-- Testing changes and preparing controlled releases
-- Using operational data to guide technical decisions
-- Exploring local audio and video tooling: ASR, caption alignment and vertical-video layout QA
+- Growing the Archolos map and its data pipeline
+- Reliable Python publishing workflows
+- Production WordPress sites and staged releases
+- Diagnosing integration failures and improving recovery
+- Local audio and video tooling: speech recognition, caption alignment and vertical-video layout checks
 
 ## Portfolio
 
 🌐 **Portfolio website:** [isentor.github.io](https://isentor.github.io)
 
-The website includes project descriptions, technical case studies and selected public work, with implemented features distinguished from work in progress.
+Project descriptions and case studies, with live features clearly separated from work in progress.
 
-## How I develop projects
+## How I work
 
-I define requirements and acceptance criteria, make technical decisions and contribute to implementation. I use Codex and Claude for analysis, coding, testing and documentation, then review the results before accepting changes or releasing them.
+I define requirements and acceptance criteria, make technical decisions and contribute to implementation. I use Codex and Claude for analysis, coding, testing and documentation, then review the results before accepting or releasing anything.
 
 My media experiments extend existing tools rather than claim authorship of their underlying models or platforms. They are prototypes and benchmarks, not finished production systems.
 
 ## Contact
 
-If you'd like to discuss a project, collaboration or professional opportunity, feel free to reach out through GitHub.
+Have a project in mind, or want to collaborate? Reach out through GitHub or [LinkedIn](https://www.linkedin.com/in/maurycy-pytel-032b2a107/).
